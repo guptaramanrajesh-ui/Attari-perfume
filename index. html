@@ -1,0 +1,376 @@
+attari-perfume-website/
+├── index.html
+├── css/
+│   ├── style.css
+│   └── responsive.css
+├── js/
+│   └── main.js
+└── images/
+    └── (place your product images here)<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATTARI PERFUME – Premium Lifestyle Destination</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="logo-container">
+                <span class="preloader-logo">A</span>
+            </div>
+            <div class="preloader-text">ATTARI PERFUME</div>
+            <div class="preloader-line"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="header-contact">
+                        <span><i class="fas fa-phone-alt"></i> +1 234 567 8900</span>
+                        <span><i class="fas fa-envelope"></i> info@attariperfume.com</span>
+                    </div>
+                    <div class="header-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-content">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">A</span>
+                        <span class="logo-text">ATTARI <span class="logo-highlight">PERFUME</span></span>
+                    </a>
+                    
+                    <ul class="nav-menu">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#fragrances" class="nav-link">Fragrances</a></li>
+                        <li><a href="#watches" class="nav-link">Watches</a></li>
+                        <li><a href="#footwear" class="nav-link">Footwear</a></li>
+                        <li><a href="#accessories" class="nav-link">Accessories</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                    
+                    <div class="nav-actions">
+                        <button class="search-btn"><i class="fas fa-search"></i></button>
+                        <button class="cart-btn">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </button>
+                        <button class="menu-toggle" id="menu-toggle">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?w=1920&q=80');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-subtitle">Welcome to Attari Perfume</span>
+                    <h1 class="hero-title">Where Luxury Meets <span class="highlight">Everyday Style</span></h1>
+                    <p class="hero-description">Discover premium fragrances, elegant timepieces, and stylish accessories curated for those who appreciate sophistication.</p>
+                    <div class="hero-buttons">
+                        <a href="#fragrances" class="btn btn-primary">Explore Collection</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1523293188086-b589b9b14552?w=1920&q=80');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-subtitle">Premium Fragrances</span>
+                    <h1 class="hero-title">Long-Lasting <span class="highlight">Luxury Scents</span></h1>
+                    <p class="hero-description">Experience the finest attars and perfumes crafted for every occasion and mood.</p>
+                    <div class="hero-buttons">
+                        <a href="#fragrances" class="btn btn-primary">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=1920&q=80');">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-subtitle">Elegant Timepieces</span>
+                    <h1 class="hero-title">Timeless <span class="highlight">Sophistication</span></h1>
+                    <p class="hero-description">Premium watches for men and women, blending modern trends with classic elegance.</p>
+                    <div class="hero-buttons">
+                        <a href="#watches" class="btn btn-primary">View Collection</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slider-controls">
+            <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Free Shipping</h3>
+                        <p>On all orders over $100</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Secure Payment</h3>
+                        <p>100% secure transactions</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Easy Returns</h3>
+                        <p>30-day return policy</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>24/7 Support</h3>
+                        <p>Dedicated customer service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">What You'll Find</span>
+                <h2 class="section-title">Premium Collections</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card large">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=800&q=80" alt="Fragrances">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <h3>Exclusive Attars & Perfumes</h3>
+                        <p>Long-lasting, rich fragrances for every mood and occasion</p>
+                        <a href="#fragrances" class="category-link">Discover More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600&q=80" alt="Watches">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <h3>Stylish Watches</h3>
+                        <p>Elegant designs with premium finish</p>
+                        <a href="#watches" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=80" alt="Footwear">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <h3>Footwear Collection</h3>
+                        <p>Sandals, flip-flops & fashionable styles</p>
+                        <a href="#footwear" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1576053139778-7e32f2ae3cfd?w=600&q=80" alt="Accessories">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <h3>Trending Accessories</h3>
+                        <p>Handpicked items to upgrade your personality</p>
+                        <a href="#accessories" class="category-link">View All <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section - Fragrances -->
+    <section class="products" id="fragrances">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Premium Selection</span>
+                <h2 class="section-title">Exclusive Attars & Perfumes</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=500&q=80" alt="Luxury Perfume">
+                        <div class="product-badge">New</div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <h3 class="product-title">Royal Oud Attar</h3>
+                        <p class="product-description">A luxurious blend of rare oud and oriental notes</p>
+                        <div class="product-price">
+                            <span class="current-price">$89.99</span>
+                            <span class="original-price">$120.00</span>
+                        </div>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=500&q=80" alt="Premium Perfume">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <h3 class="product-title">Midnight Rose</h3>
+                        <p class="product-description">Enchanting floral fragrance with deep woody undertones</p>
+                        <div class="product-price">
+                            <span class="current-price">$75.00</span>
+                        </div>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523293188086-b589b9b14552?w=500&q=80" alt="Designer Perfume">
+                        <div class="product-badge sale">-25%</div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <h3 class="product-title">Aqua Marine</h3>
+                        <p class="product-description">Fresh and aquatic scent for the modern gentleman</p>
+                        <div class="product-price">
+                            <span class="current-price">$56.25</span>
+                            <span class="original-price">$75.00</span>
+                        </div>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=500&q=80" alt="Attar Perfume">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <h3 class="product-title">Musk Delight</h3>
+                        <p class="product-description">Classic musk blend with subtle floral notes</p>
+                        <div class="product-price">
+                            <span class="current-price">$65.00</span>
+                        </div>
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-footer">
+                <a href="#" class="btn btn-outline">View All Fragrances</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section - Watches -->
+    <section class="products alt-bg" id="watches">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Timeless Elegance</span>
+                <h2 class="section-title">Premium Watches Collection</h2>
+                <div class="section-divider"></div
